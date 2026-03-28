@@ -1,0 +1,5 @@
+{
+  "name": "Inca World Travels",
+  "description": "Agencia de turismo arqueológico en Cusco, Perú. Especialistas en Machu Picchu, Valle Sagrado y tours culturales.",
+  "requestFramePermissions": ["geolocation"]
+}

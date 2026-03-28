@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-inca-gold: #C9A84C;
+  --color-inca-red: #8B3A2A;
+  --color-inca-green: #2D6A4F;
+  --color-inca-stone: #F5F0E8;
+  
+  --font-display: "Cinzel Decorative", serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-serif bg-inca-stone text-zinc-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply bg-inca-gold text-white px-8 py-3 rounded-none font-display text-sm tracking-widest transition-all duration-300 hover:bg-inca-red hover:shadow-[0_0_20px_rgba(201,168,76,0.4)] active:scale-95;
+  }
+  
+  .inca-card {
+    @apply bg-white border border-inca-gold/20 overflow-hidden transition-all duration-500 hover:border-inca-gold hover:shadow-xl;
+  }
+}
